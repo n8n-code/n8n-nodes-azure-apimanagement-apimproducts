@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevAzureApimanagementApimproducts",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-apimanagement-apimproducts"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-apimanagement-apimproducts?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
